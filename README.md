@@ -28,5 +28,5 @@ and a **Streamlit web app** is built to allow users to enter plant details and g
 
 ---
 
-## 📁 Project Folder Structure
+
 
